@@ -55,3 +55,9 @@ Reshma K
 
 ## Training
 AI Powered Software Testing - Entri
+## Project Documents
+
+- [Test Plan](Saucedemo%20Test%20Plan.doc)
+- [Test Cases](Test%20cases.xlsx)
+- [Requirement Traceability Matrix (RTM)](RTM%20saucedemo.xlsx)
+- [Test Summary Report](Test%20Summary.docx)
