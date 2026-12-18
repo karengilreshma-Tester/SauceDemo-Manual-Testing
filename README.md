@@ -61,4 +61,5 @@ AI Powered Software Testing - Entri
 - [Test Cases](Test%20cases.xlsx)
 - [Requirement Traceability Matrix (RTM)](RTM%20saucedemo.xlsx)
 - [Test Summary Report](Test%20Summary.docx)
-- - [Bug Report](Bug%20Report%20Sauce%20Demo.xlsx)
+- [Bug Report](Bug%20Report%20Sauce%20Demo.xlsx)
+
